@@ -11,12 +11,12 @@
 | [D_世田_逆散乱.ipynb](D_世田_逆散乱.ipynb) | Jupyter Notebook（演習） |
 
 - Notebook は GitHub 上でそのままプレビューできます。実行する場合は
-  [Google Colab で開く](https://colab.research.google.com/github/takuya-yoda/lecture-2026-ai-public/blob/main/D_%E4%B8%96%E7%94%B0_%E9%80%86%E6%95%A3%E4%B9%B1.ipynb)
+  [Google Colab で開く](https://colab.research.google.com/github/takuya-yoda/ai-human-society-2026-public/blob/main/D_%E4%B8%96%E7%94%B0_%E9%80%86%E6%95%A3%E4%B9%B1.ipynb)
 
 ## 一括ダウンロード
 
 ページ上部の **Code ▸ Download ZIP**、または
-[こちらから ZIP を直接ダウンロード](https://github.com/takuya-yoda/lecture-2026-ai-public/archive/refs/heads/main.zip)
+[こちらから ZIP を直接ダウンロード](https://github.com/takuya-yoda/ai-human-society-2026-public/archive/refs/heads/main.zip)
 
 ## License
 
