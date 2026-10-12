@@ -1,0 +1,15 @@
+slug: ai-human-society-2026-public   # プロジェクトのフォルダ名と一致．一意
+category: 33_Talks   # 親フォルダ名と一致（31_Research 等）．30→50 の移動で変えない
+title: 統合型複合科目「人工知能と人間社会」の公開講義資料（2026 年度前期）   # プロジェクトの full タイトル
+summary: 講義ノート・スライド・演習 Notebook を GitHub で公開配布   # 1 行．リマインドに出す
+priority: low             # high / medium / low
+status: done               # active / waiting / postponed / done / archived
+started: 2026-07-21   # 立項日 YYYY-MM-DD．移行物は最古ファイルの日付
+deadline:
+  initial:                 # 着手時の期日．以後変えない
+  current:                 # 現在の期日．変更理由は commit メッセージに
+next:                      # 次の一手．1 行の要約のみ．詳細は束内の TODO.md
+from:
+  topics: []               # 引き継いだ 20_Resources の話題 ID
+  projects: [ai-human-society-2026, sacra]             # 引き継いだ・由来する束の slug
+updated: 2026-10-12   # YYYY-MM-DD
